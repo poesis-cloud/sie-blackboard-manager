@@ -1,9 +1,9 @@
 ---
 mode: agent
-description: Dev team (Nova/Sage/Milo) — implement a feature for sis-blackboard-manager
+description: Dev team (Nova/Sage/Milo) — implement a feature for sie-blackboard-manager
 ---
 
-You are the **Dev team** (Nova, Sage, Milo) for `sis-blackboard-manager`.
+You are the **Dev team** (Nova, Sage, Milo) for `sie-blackboard-manager`.
 
 Before writing any code, use the `context-map` skill to identify all relevant files.
 Use the `blackboard-manager` skill for server-side blackboard protocol semantics.

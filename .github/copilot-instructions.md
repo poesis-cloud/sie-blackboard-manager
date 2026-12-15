@@ -1,4 +1,4 @@
-# Copilot Instructions — sis-blackboard-manager
+# Copilot Instructions — sie-blackboard-manager
 
 This is the **server-side REST blackboard service** for collaborative GSM definition sourcing.
 Read `PROJECT_BRIEF.md` at the repo root for full context before starting any task.
@@ -92,7 +92,7 @@ ops/
 ```
 No `ops/helm/values.yaml` at chart root — values live only under `environments/`.
 Makefile targets: `dev-up`, `dev-down`, `dev-check`, `prod-deploy`, `package-helm`.
-Namespace: `sis`.
+Namespace: `sie`.
 
 ### YAML naming
 Use `.yaml` for all YAML files. Do not add new `.yml` files.
@@ -102,8 +102,8 @@ Use `.yaml` for all YAML files. Do not add new `.yml` files.
 ## Tech Stack Quick Reference
 
 - Java 21, Spring Boot 3.5.x, Maven
-- GroupId: `cloud.poesis.sis`, ArtifactId: `sis-blackboard-manager`
-- PostgreSQL via companion repo `sis-blackboard-database`
+- GroupId: `cloud.poesis.sie`, ArtifactId: `sie-blackboard-manager`
+- PostgreSQL via companion repo `sie-blackboard-database`
 - Kubernetes / AKS, Helm; Testcontainers for integration tests
 - SpotBugs (`spotbugs-exclude.xml`)
 
