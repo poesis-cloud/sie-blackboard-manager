@@ -1,7 +1,7 @@
-# SIS Blackboard Manager
+# SIE Blackboard Manager
 
-[![CI](https://github.com/poesis-cloud/sis-blackboard-manager/actions/workflows/ci.yaml/badge.svg)](https://github.com/poesis-cloud/sis-blackboard-manager/actions/workflows/ci.yaml)
-[![Release](https://img.shields.io/github/v/release/poesis-cloud/sis-blackboard-manager)](https://github.com/poesis-cloud/sis-blackboard-manager/releases/latest)
+[![CI](https://github.com/poesis-cloud/sie-blackboard-manager/actions/workflows/ci.yaml/badge.svg)](https://github.com/poesis-cloud/sie-blackboard-manager/actions/workflows/ci.yaml)
+[![Release](https://img.shields.io/github/v/release/poesis-cloud/sie-blackboard-manager)](https://github.com/poesis-cloud/sie-blackboard-manager/releases/latest)
 [![Coverage gate](https://img.shields.io/badge/JaCoCo-%E2%89%A595%25%20instruction%20coverage%20enforced-brightgreen)](pom.xml)
 [![Java](https://img.shields.io/badge/Java-21-orange)](pom.xml)
 [![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.5-6DB33F)](pom.xml)
@@ -10,11 +10,11 @@
 A **generic, domain-agnostic REST blackboard service** for collaborative
 definition sourcing.
 
-This service is part of **SIS (Systemic Intelligence Sourcing)**. It owns the persisted blackboard
+This service is part of **SIE (Systemic Intelligence Engine)**. It owns the persisted blackboard
 data and the seal lifecycle that turns client-contributed hypotheses into a
 sealed, byte-stable, auditable contribution stream. It does not interpret any
 domain ontology and it does not reduce contributions: client sourcers (e.g.
-the SIS Code Sourcer) declare panels and slot schemas
+the SIE Code Sourcer) declare panels and slot schemas
 entirely as data via REST; client controllers reduce the sealed stream
 client-side.
 
@@ -29,12 +29,12 @@ be added to the substrate only if a concrete client need surfaces.
 
 ---
 
-## 1. Role in SIS
+## 1. Role in SIE
 
 ```
 ┌───────────────────┐    HTTP/REST    ┌──────────────────────────────┐
-│ Client sourcer    │ ──────────────► │  SIS Blackboard Manager      │
-│ (e.g. SIS         │                 │  (this service)              │
+│ Client sourcer    │ ──────────────► │  SIE Blackboard Manager      │
+│ (e.g. SIE         │                 │  (this service)              │
 │  Code Sourcer)    │ ◄────────────── │                              │
 │                   │   sealed        │  - Blackboard resource       │
 │                   │   contribution  │  - Panel / Slot registry     │
@@ -215,7 +215,7 @@ Everything else is client controller territory.
 
 The end-to-end REST sequence diagram (client-driven) lives in the
 first client sourcer that exercises this service:
-[sis-code-sourcer/def/blackboard-workflow.puml](../../sis/sis-code-sourcer/def/blackboard-workflow.puml).
+[sie-code-sourcer/def/blackboard-workflow.puml](../../sie/sie-code-sourcer/def/blackboard-workflow.puml).
 
 ---
 
@@ -242,8 +242,8 @@ Deliberately out of scope (client-side concerns):
   same-Blackboard `derivedContribution` lineage).
 
 These were all part of the previous engine-loaded "Pack" model. They now
-live in client sourcer repositories (the first one being SIS's
-[sis-code-sourcer](../../sis/sis-code-sourcer/)).
+live in client sourcer repositories (the first one being SIE's
+[sie-code-sourcer](../../sie/sie-code-sourcer/)).
 
 ---
 
